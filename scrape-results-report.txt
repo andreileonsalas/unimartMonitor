@@ -1,5 +1,5 @@
 📊 REPORTE POST-SCRAPE: Resultados del Scraping
 ======================================================================
-Fecha: 2026-11-01T11:04:18.376Z
+Fecha: 2026-11-08T11:01:55.552Z
 
 📈 ESTADÍSTICAS GENERALES:
